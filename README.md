@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**eyeibiombe-art/eyeibiombe-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Ombe Ruthmary Eyeibi 👋
 
-Here are some ideas to get you started:
+I'm a Computer Science student at Rivers State University with an interest in Front-End Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently learning and working with HTML, CSS and JavaScript, while also learning MySQL.
+
+### 🛠️ Technologies & Tools
+- HTML5
+- CSS3
+- JavaScript
+- MySQL
+- Git & GitHub
+
+### 🌱 Currently Learning
+- JavaScript
+- MySQL
+
+### 🎯 Goals
+- Improve my front-end development skills.
+- Build practical projects.
+- Gain experience through internships and collaboration.
+
+### 📫 Connect with me
+- LinkedIn: Coming soon
+  
